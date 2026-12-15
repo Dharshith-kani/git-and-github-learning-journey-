@@ -1,1 +1,1 @@
-# git-and-github-learning-journey-
+# git-and-github-learning-journey
